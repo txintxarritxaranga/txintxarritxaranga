@@ -141,7 +141,8 @@ document.addEventListener('DOMContentLoaded', () => {
             promoCtaPre: "IKUSI",
             promoTracks: "ABESTIAK",
             footerTitle: "KONTAKTUA<span class=\"text-gold\">!</span>",
-            footerDesc: "Deitu eta eraman txintxarriren magia zure ekitaldira."
+            footerDesc: "Deitu eta eraman txintxarriren magia zure ekitaldira.",
+            footerAdmin: "Kudeaketa"
         },
         es: {
             navAbout: "BIOGRAFIA",
@@ -165,7 +166,8 @@ document.addEventListener('DOMContentLoaded', () => {
             promoCtaPre: "VER EN",
             promoTracks: "CANCIONES",
             footerTitle: "¡CONTACTO<span class=\"text-gold\">!</span>",
-            footerDesc: "Llama y lleva la magia de txintxarri a tu evento."
+            footerDesc: "Llama y lleva la magia de txintxarri a tu evento.",
+            footerAdmin: "Gestión"
         }
     };
 
